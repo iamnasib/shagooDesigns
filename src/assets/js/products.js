@@ -2343,5 +2343,587 @@ window.PRODUCTS = [
   "range": "Korean Collection",
   "img": "wallpaper/korean-10.webp",
   "specs": null
+ },
+ {
+  "id": "glossy-8001",
+  "name": "3-Strip 8001",
+  "code": "8001",
+  "collection": "flooring",
+  "range": "3-Strip Glossy",
+  "img": "flooring/glossy-8001.webp",
+  "specs": {
+   "Size": "1217 x 195 x 8.3 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Glossy, U-groove",
+   "Packing": "8 planks / 20.70 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "glossy-8002",
+  "name": "3-Strip 8002",
+  "code": "8002",
+  "collection": "flooring",
+  "range": "3-Strip Glossy",
+  "img": "flooring/glossy-8002.webp",
+  "specs": {
+   "Size": "1217 x 195 x 8.3 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Glossy, U-groove",
+   "Packing": "8 planks / 20.70 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "glossy-8003",
+  "name": "3-Strip 8003",
+  "code": "8003",
+  "collection": "flooring",
+  "range": "3-Strip Glossy",
+  "img": "flooring/glossy-8003.webp",
+  "specs": {
+   "Size": "1217 x 195 x 8.3 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Glossy, U-groove",
+   "Packing": "8 planks / 20.70 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "glossy-8005",
+  "name": "3-Strip 8005",
+  "code": "8005",
+  "collection": "flooring",
+  "range": "3-Strip Glossy",
+  "img": "flooring/glossy-8005.webp",
+  "specs": {
+   "Size": "1217 x 195 x 8.3 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Glossy, U-groove",
+   "Packing": "8 planks / 20.70 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "glossy-8006",
+  "name": "3-Strip 8006",
+  "code": "8006",
+  "collection": "flooring",
+  "range": "3-Strip Glossy",
+  "img": "flooring/glossy-8006.webp",
+  "specs": {
+   "Size": "1217 x 195 x 8.3 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Glossy, U-groove",
+   "Packing": "8 planks / 20.70 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-08",
+  "name": "Endura LC-08",
+  "code": "LC-08",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-08.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-09",
+  "name": "Endura LC-09",
+  "code": "LC-09",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-09.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-10",
+  "name": "Endura LC-10",
+  "code": "LC-10",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-10.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-11",
+  "name": "Endura LC-11",
+  "code": "LC-11",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-11.webp",
+  "specs": {
+   "Size": "1218 x 168 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks / 22 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-15t",
+  "name": "Endura LC-15T",
+  "code": "LC-15T",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-15t.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-16m",
+  "name": "Endura LC-16M",
+  "code": "LC-16M",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-16m.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-17w",
+  "name": "Endura LC-17W",
+  "code": "LC-17W",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-17w.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-19w",
+  "name": "Endura LC-19W",
+  "code": "LC-19W",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-19w.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-20r",
+  "name": "Endura LC-20R",
+  "code": "LC-20R",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-20r.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-21r",
+  "name": "Endura LC-21R",
+  "code": "LC-21R",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-21r.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-23b",
+  "name": "Endura LC-23B",
+  "code": "LC-23B",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-23b.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-24a",
+  "name": "Endura LC-24A",
+  "code": "LC-24A",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-24a.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-25d",
+  "name": "Endura LC-25D",
+  "code": "LC-25D",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-25d.webp",
+  "specs": {
+   "Size": "1218 x 168 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks / 22 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-27",
+  "name": "Endura LC-27",
+  "code": "LC-27",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-27.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-29",
+  "name": "Endura LC-29",
+  "code": "LC-29",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-29.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-52d",
+  "name": "Endura LC-52D",
+  "code": "LC-52D",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-52d.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "endura-lc-71",
+  "name": "Endura LC-71",
+  "code": "LC-71",
+  "collection": "flooring",
+  "range": "Endura Matt",
+  "img": "flooring/endura-lc-71.webp",
+  "specs": {
+   "Size": "1218 x 198 x 8 mm",
+   "Core": "HDF, AC4",
+   "Finish": "Matt, click-lock",
+   "Packing": "10 planks per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "herringbone-hb01",
+  "name": "Herringbone HB 01",
+  "code": "HB 01",
+  "collection": "flooring",
+  "range": "Herringbone",
+  "img": "flooring/herringbone-hb01.webp",
+  "specs": {
+   "Pattern": "Herringbone",
+   "Type": "Laminate"
+  }
+ },
+ {
+  "id": "herringbone-hb02",
+  "name": "Herringbone HB 02",
+  "code": "HB 02",
+  "collection": "flooring",
+  "range": "Herringbone",
+  "img": "flooring/herringbone-hb02.webp",
+  "specs": {
+   "Pattern": "Herringbone",
+   "Type": "Laminate"
+  }
+ },
+ {
+  "id": "herringbone-hb03",
+  "name": "Herringbone HB 03",
+  "code": "HB 03",
+  "collection": "flooring",
+  "range": "Herringbone",
+  "img": "flooring/herringbone-hb03.webp",
+  "specs": {
+   "Pattern": "Herringbone",
+   "Type": "Laminate"
+  }
+ },
+ {
+  "id": "herringbone-hb04",
+  "name": "Herringbone HB 04",
+  "code": "HB 04",
+  "collection": "flooring",
+  "range": "Herringbone",
+  "img": "flooring/herringbone-hb04.webp",
+  "specs": {
+   "Pattern": "Herringbone",
+   "Type": "Laminate"
+  }
+ },
+ {
+  "id": "herringbone-hb05",
+  "name": "Herringbone HB 05",
+  "code": "HB 05",
+  "collection": "flooring",
+  "range": "Herringbone",
+  "img": "flooring/herringbone-hb05.webp",
+  "specs": {
+   "Pattern": "Herringbone",
+   "Type": "Laminate"
+  }
+ },
+ {
+  "id": "emerald-kr-a1",
+  "name": "Emerald KR-A1",
+  "code": "KR-A1",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-kr-a1.webp",
+  "specs": {
+   "Size": "400 x 800 x 8.3 mm",
+   "Finish": "Glossy, EIR wood texture",
+   "Edge": "U-groove",
+   "Packing": "5 planks / 21 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "emerald-kr-a2",
+  "name": "Emerald KR-A2",
+  "code": "KR-A2",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-kr-a2.webp",
+  "specs": {
+   "Size": "400 x 800 x 8.3 mm",
+   "Finish": "Glossy, EIR wood texture",
+   "Edge": "U-groove",
+   "Packing": "5 planks / 21 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "emerald-kr-a3",
+  "name": "Emerald KR-A3",
+  "code": "KR-A3",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-kr-a3.webp",
+  "specs": {
+   "Size": "400 x 800 x 8.3 mm",
+   "Finish": "Glossy, EIR wood texture",
+   "Edge": "U-groove",
+   "Packing": "5 planks / 21 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "emerald-kr-t3",
+  "name": "Emerald KR-T3",
+  "code": "KR-T3",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-kr-t3.webp",
+  "specs": {
+   "Size": "400 x 800 x 8.3 mm",
+   "Finish": "Glossy, EIR wood texture",
+   "Edge": "U-groove",
+   "Packing": "5 planks / 21 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "emerald-kr-t5",
+  "name": "Emerald KR-T5",
+  "code": "KR-T5",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-kr-t5.webp",
+  "specs": {
+   "Size": "400 x 800 x 8.3 mm",
+   "Finish": "Glossy, EIR wood texture",
+   "Edge": "U-groove",
+   "Packing": "5 planks / 21 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "emerald-cv-4001",
+  "name": "Emerald CV-4001",
+  "code": "CV-4001",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-cv-4001.webp",
+  "specs": {
+   "Size": "1225 x 403 x 8.3 mm",
+   "Finish": "EIR wood texture",
+   "Pattern": "Chevron",
+   "Packing": "5 planks / 26.55 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "emerald-cv-4002",
+  "name": "Emerald CV-4002",
+  "code": "CV-4002",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-cv-4002.webp",
+  "specs": {
+   "Size": "1225 x 403 x 8.3 mm",
+   "Finish": "EIR wood texture",
+   "Pattern": "Chevron",
+   "Packing": "5 planks / 26.55 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "emerald-cv-4003",
+  "name": "Emerald CV-4003",
+  "code": "CV-4003",
+  "collection": "flooring",
+  "range": "Emerald Tile",
+  "img": "flooring/emerald-cv-4003.webp",
+  "specs": {
+   "Size": "1225 x 403 x 8.3 mm",
+   "Finish": "EIR wood texture",
+   "Pattern": "Chevron",
+   "Packing": "5 planks / 26.55 sq ft per box",
+   "Warranty": "10 yr domestic, 5 yr commercial"
+  }
+ },
+ {
+  "id": "kb-ta-11",
+  "name": "KB TA 11",
+  "code": "KB TA 11",
+  "collection": "flooring",
+  "range": "Parquet tiles",
+  "img": "flooring/kb-ta-11.webp",
+  "specs": null
+ },
+ {
+  "id": "kb-412",
+  "name": "KB 412",
+  "code": "KB 412",
+  "collection": "flooring",
+  "range": "Parquet tiles",
+  "img": "flooring/kb-412.webp",
+  "specs": null
+ },
+ {
+  "id": "kb-413",
+  "name": "KB 413",
+  "code": "KB 413",
+  "collection": "flooring",
+  "range": "Parquet tiles",
+  "img": "flooring/kb-413.webp",
+  "specs": null
+ },
+ {
+  "id": "el103",
+  "name": "EL103",
+  "code": "EL103",
+  "collection": "flooring",
+  "range": "Laminate planks",
+  "img": "flooring/el103.webp",
+  "specs": null
+ },
+ {
+  "id": "el110",
+  "name": "EL110",
+  "code": "EL110",
+  "collection": "flooring",
+  "range": "Laminate planks",
+  "img": "flooring/el110.webp",
+  "specs": null
+ },
+ {
+  "id": "el111",
+  "name": "EL111",
+  "code": "EL111",
+  "collection": "flooring",
+  "range": "Laminate planks",
+  "img": "flooring/el111.webp",
+  "specs": null
+ },
+ {
+  "id": "lc07a",
+  "name": "LC07A",
+  "code": "LC07A",
+  "collection": "flooring",
+  "range": "Laminate planks",
+  "img": "flooring/lc07a.webp",
+  "specs": null
+ },
+ {
+  "id": "lc011a",
+  "name": "LC011A",
+  "code": "LC011A",
+  "collection": "flooring",
+  "range": "Laminate planks",
+  "img": "flooring/lc011a.webp",
+  "specs": null
  }
 ];

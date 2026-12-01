@@ -8,6 +8,7 @@ const COLLECTIONS = {
   luxe: "Luxe marble panels",
   prima: "Prima panels",
   wallpaper: "Wallpapers",
+  flooring: "Flooring",
 };
 const $ = (s, r = document) => r.querySelector(s);
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -144,7 +145,7 @@ if (detail) {
       ? Object.entries(p.specs)
           .map(([k, v]) => `<div class="rounded-2xl bg-white p-4"><dt class="text-xs text-muted">${esc(k)}</dt><dd class="mt-1 font-medium">${esc(v)}</dd></div>`)
           .join("")
-      : `<p class="col-span-2 text-muted">Roll size, coverage and pricing on request. Ask us for a sample.</p>`;
+      : `<p class="col-span-2 text-muted">Sizes, coverage and pricing on request. Ask us for a sample.</p>`;
     const msg = `Hi Shagoo Designs, I'm interested in ${p.name} (${p.range}${p.code && p.code !== p.range ? ", " + p.code : ""}).`;
     detail.innerHTML = `
       <nav class="py-6 text-sm text-muted" aria-label="Breadcrumb">
